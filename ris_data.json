@@ -7,21 +7,20 @@
       "abfahrt": "14:00",
       "ankunft": "14:45",
       "gleis": "3",
-      "hinweis": "Planmäßig"
+      "hinweis": "Planmäßig",
+      "halte": [
+        { "station": "Gratzburg Hbf", "ank": null, "abf": "14:00", "gleis": "3" },
+        { "station": "Neukirchen Hbf", "ank": "14:17", "abf": "14:19", "gleis": "2" },
+        { "station": "Blankenweiler-Uhlbach", "ank": "14:31", "abf": "14:32", "gleis": "1" },
+        { "station": "Rübelheim Hbf", "ank": "14:45", "abf": null, "gleis": "4" }
+      ]
     }
   },
   "kommunikation": [
     {
       "id": "INFO-1001",
       "titel": "Betriebsaufnahme RSBRiS",
-      "text": "Leitstelle und Funk aktiv.",
-      "zeit": "System"
-    }
-  ],
-  "funk": [
-    {
-      "sender": "Dispo RSB",
-      "nachricht": "Betriebsfunk bereit.",
+      "text": "Leitstelle und Disposition aktiv.",
       "zeit": "System"
     }
   ],
