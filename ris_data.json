@@ -1,5 +1,5 @@
 {
-  "zugdaten": {
+  "zugdaten": [
     "35000": {
       "linie": "S25",
       "von": "Rheinbogen RSB",
@@ -3808,7 +3808,7 @@
         }
       ]
     }
-  }
+]
   "kommunikation": [
     {
       "id": "INFO-1001",
