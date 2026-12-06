@@ -1,0 +1,40 @@
+{
+  "zugdaten": {
+    "35000": {
+      "linie": "S25",
+      "von": "Rheinbogen RSB",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "03:01",
+      "ankunft": "03:10",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        { "station": "Rheinbogen RSB", "ank": null, "abf": "03:01", "gleis": "2" },
+        { "station": "Rheinbogen Messe", "ank": "03:03", "abf": "03:03", "gleis": "5" },
+        { "station": "Rheinbogen Markt", "ank": "03:04", "abf": "03:04", "gleis": "1" },
+        { "station": "Rheinbogen Nord", "ank": "03:05", "abf": "03:05", "gleis": "3" },
+        { "station": "Rheinbogen Rathaus", "ank": "03:06", "abf": "03:06", "gleis": "1" },
+        { "station": "Rheinbogen Hbf", "ank": "03:08", "abf": "03:08", "gleis": "3" },
+        { "station": "Rheinbogen Wessthafen", "ank": "03:10", "abf": null, "gleis": "1" },
+      ],
+    }
+  },
+  "kommunikation": [
+    {
+      "id": "INFO-1001",
+      "titel": "Betriebsaufnahme RSBRiS",
+      "text": "Leitstelle und Disposition aktiv.",
+      "zeit": "System"
+    }
+  ],
+  "schichtplan": {
+    "101": {
+      "bezeichnung": "Frühschicht RE12",
+      "zeit": "14:00 - 16:00 Uhr",
+      "zugnummern": "21201, 21202",
+      "start_ziel": "Gratzburg Hbf <-> Rübelheim Hbf",
+      "fahrzeug": "BR 146.2",
+      "hinweis": "Planmäßig"
+    }
+  }
+}
