@@ -68,5 +68,12 @@
         "klasse": "1. Klasse",
         "strecke": "********** Markt",
         "expires_at": "2026-12-01T20:10:48.058806Z"
+    },
+    "RSB-563856": {
+        "roblox_user": "Eliyas986",
+        "zugtyp": "ic",
+        "klasse": "firstclass",
+        "strecke": "Bonn Hbf -> Köln Hbf",
+        "expires_at": "2026-12-06T14:30:56.256635Z"
     }
 }
