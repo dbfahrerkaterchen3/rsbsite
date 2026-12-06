@@ -1,40 +1,5 @@
 {
   "zugdaten": {
-    "21201": {
-      "linie": "RE12",
-      "von": "Gratzburg Hbf",
-      "nach": "Rübelheim Hbf",
-      "abfahrt": "14:00",
-      "ankunft": "14:45",
-      "gleis": "3",
-      "hinweis": "Planmäßig",
-      "halte": [
-        {
-          "station": "Gratzburg Hbf",
-          "ank": null,
-          "abf": "14:00",
-          "gleis": "3"
-        },
-        {
-          "station": "Neukirchen Hbf",
-          "ank": "14:17",
-          "abf": "14:19",
-          "gleis": "2"
-        },
-        {
-          "station": "Blankenweiler-Uhlbach",
-          "ank": "14:31",
-          "abf": "14:32",
-          "gleis": "1"
-        },
-        {
-          "station": "Rübelheim Hbf",
-          "ank": "14:45",
-          "abf": null,
-          "gleis": "4"
-        }
-      ]
-    },
     "35000": {
       "linie": "S25",
       "von": "Rheinbogen RSB",
