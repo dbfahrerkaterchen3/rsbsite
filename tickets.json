@@ -89,5 +89,12 @@
         "klasse": "firstclass",
         "strecke": "A -> C",
         "expires_at": "2026-12-06T14:40:36.653851Z"
+    },
+    "RSB-587655": {
+        "roblox_user": "Eliyas986",
+        "zugtyp": "rbre",
+        "klasse": "firstclass",
+        "strecke": "A -> C",
+        "expires_at": "2026-12-06T21:07:35.550298Z"
     }
 }
