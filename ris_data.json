@@ -7,18 +7,3809 @@
       "abfahrt": "03:01",
       "ankunft": "03:10",
       "gleis": "2",
+      "hinweis": "GLEISÄNDERUNG: RMS VON 5 STATT 3",
+      "halte": [
+        {
+          "station": "Rheinbogen RSB",
+          "ank": null,
+          "abf": "03:01",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "03:03",
+          "abf": "03:03",
+          "gleis": "5"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "03:04",
+          "abf": "03:04",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "03:05",
+          "abf": "03:05",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "03:06",
+          "abf": "03:06",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "03:08",
+          "abf": "03:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "03:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35001": {
+      "linie": "S25",
+      "von": "Rheinbogen RSB",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "05:00",
+      "ankunft": "05:13",
+      "gleis": "2",
+      "hinweis": "GLEISÄNDERUNG: RMS VON 5 STATT 3",
+      "halte": [
+        {
+          "station": "Rheinbogen RSB",
+          "ank": null,
+          "abf": "05:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "05:02",
+          "abf": "05:02",
+          "gleis": "5"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "05:03",
+          "abf": "05:03",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "05:04",
+          "abf": "05:04",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "05:05",
+          "abf": "05:05",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "05:06",
+          "abf": "05:11",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "05:13",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35002": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "06:01",
+      "ankunft": "06:02",
+      "gleis": "1",
       "hinweis": "Planmäßig",
       "halte": [
-        { "station": "Rheinbogen RSB", "ank": null, "abf": "03:01", "gleis": "2" },
-        { "station": "Rheinbogen Messe", "ank": "03:03", "abf": "03:03", "gleis": "5" },
-        { "station": "Rheinbogen Markt", "ank": "03:04", "abf": "03:04", "gleis": "1" },
-        { "station": "Rheinbogen Nord", "ank": "03:05", "abf": "03:05", "gleis": "3" },
-        { "station": "Rheinbogen Rathaus", "ank": "03:06", "abf": "03:06", "gleis": "1" },
-        { "station": "Rheinbogen Hbf", "ank": "03:08", "abf": "03:08", "gleis": "3" },
-        { "station": "Rheinbogen Wessthafen", "ank": "03:10", "abf": null, "gleis": "1" }
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "06:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "06:02",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35003": {
+      "linie": "S25X",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "06:14",
+      "ankunft": "06:25",
+      "gleis": "1a",
+      "hinweis": "Ausnahmefahrt (Linie S25X)",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "06:14",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "06:15",
+          "abf": "06:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:17",
+          "abf": "06:17",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:19",
+          "abf": "06:19",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:21",
+          "abf": "06:23",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "06:25",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35101": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "03:11",
+      "ankunft": "03:21",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "03:11",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "03:13",
+          "abf": "03:13",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "03:14",
+          "abf": "03:14",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "03:15",
+          "abf": "03:15",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "03:16",
+          "abf": "03:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "03:17",
+          "abf": "03:17",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "03:18",
+          "abf": "03:18",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "03:19",
+          "abf": "03:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "03:20",
+          "abf": "03:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "03:21",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35102": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "03:26",
+      "ankunft": "03:40",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "03:26",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "03:27",
+          "abf": "03:27",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "03:28",
+          "abf": "03:28",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "03:29",
+          "abf": "03:29",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "03:30",
+          "abf": "03:30",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "03:34",
+          "abf": "03:34",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "03:35",
+          "abf": "03:35",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "03:36",
+          "abf": "03:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "03:38",
+          "abf": "03:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "03:40",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35103": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "03:41",
+      "ankunft": "03:51",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "03:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "03:43",
+          "abf": "03:43",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "03:44",
+          "abf": "03:44",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "03:45",
+          "abf": "03:45",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "03:46",
+          "abf": "03:46",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "03:47",
+          "abf": "03:47",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "03:48",
+          "abf": "03:48",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "03:49",
+          "abf": "03:49",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "03:50",
+          "abf": "03:50",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "03:51",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35104": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "03:54",
+      "ankunft": "04:06",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "03:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "03:55",
+          "abf": "03:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "03:56",
+          "abf": "03:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "03:57",
+          "abf": "03:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "03:58",
+          "abf": "03:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "03:59",
+          "abf": "03:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "04:00",
+          "abf": "04:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "04:01",
+          "abf": "04:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "04:02",
+          "abf": "04:04",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "04:06",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35105": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "04:10",
+      "ankunft": "04:21",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "04:10",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "04:12",
+          "abf": "04:13",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "04:14",
+          "abf": "04:14",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "04:15",
+          "abf": "04:15",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "04:16",
+          "abf": "04:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "04:17",
+          "abf": "04:17",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "04:18",
+          "abf": "04:18",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "04:19",
+          "abf": "04:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "04:20",
+          "abf": "04:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "04:21",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35106": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "04:24",
+      "ankunft": "04:36",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "04:24",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "04:25",
+          "abf": "04:25",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "04:26",
+          "abf": "04:26",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "04:27",
+          "abf": "04:27",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "04:28",
+          "abf": "04:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "04:29",
+          "abf": "04:29",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "04:30",
+          "abf": "04:30",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "04:31",
+          "abf": "04:31",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "04:32",
+          "abf": "04:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "04:36",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35107": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "04:40",
+      "ankunft": "04:52",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "04:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "04:42",
+          "abf": "04:44",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "04:45",
+          "abf": "04:45",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "04:46",
+          "abf": "04:46",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "04:47",
+          "abf": "04:47",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "04:48",
+          "abf": "04:48",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "04:49",
+          "abf": "04:49",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "04:50",
+          "abf": "04:50",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "04:51",
+          "abf": "04:51",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "04:52",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35108": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "04:54",
+      "ankunft": "05:06",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "04:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "04:55",
+          "abf": "04:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "04:56",
+          "abf": "04:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "04:57",
+          "abf": "04:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "04:58",
+          "abf": "04:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "04:59",
+          "abf": "04:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "05:00",
+          "abf": "05:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "05:01",
+          "abf": "05:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "05:02",
+          "abf": "05:04",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "05:06",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35109": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "05:10",
+      "ankunft": "05:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "05:10",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "05:12",
+          "abf": "05:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "05:15",
+          "abf": "05:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "05:16",
+          "abf": "05:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "05:17",
+          "abf": "05:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "05:18",
+          "abf": "05:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "05:19",
+          "abf": "05:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "05:20",
+          "abf": "05:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "05:21",
+          "abf": "05:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "05:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35110": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "05:34",
+      "ankunft": "05:35",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "05:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "05:35",
+          "abf": "05:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "05:36",
+          "abf": "05:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "05:37",
+          "abf": "05:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "05:38",
+          "abf": "05:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "05:39",
+          "abf": "05:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "05:30",
+          "abf": "05:30",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "05:31",
+          "abf": "05:31",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "05:32",
+          "abf": "05:33",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "05:35",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35111": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "06:00",
+      "ankunft": "06:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "06:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:02",
+          "abf": "06:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "06:15",
+          "abf": "06:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:16",
+          "abf": "06:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "06:17",
+          "abf": "06:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:18",
+          "abf": "06:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "06:19",
+          "abf": "06:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "06:20",
+          "abf": "06:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "06:21",
+          "abf": "06:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "06:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35112": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "06:34",
+      "ankunft": "06:45",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "06:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "06:35",
+          "abf": "06:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "06:36",
+          "abf": "06:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "06:37",
+          "abf": "06:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:38",
+          "abf": "06:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "06:39",
+          "abf": "06:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:40",
+          "abf": "06:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "06:41",
+          "abf": "06:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:42",
+          "abf": "06:43",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "06:45",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35113": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "07:00",
+      "ankunft": "07:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "07:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:02",
+          "abf": "07:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:15",
+          "abf": "07:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:16",
+          "abf": "07:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:17",
+          "abf": "07:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:18",
+          "abf": "07:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:19",
+          "abf": "07:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:20",
+          "abf": "07:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:21",
+          "abf": "07:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "07:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35114": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "07:34",
+      "ankunft": "07:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "07:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:35",
+          "abf": "07:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:36",
+          "abf": "07:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:37",
+          "abf": "07:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:38",
+          "abf": "07:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:39",
+          "abf": "07:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:40",
+          "abf": "07:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:41",
+          "abf": "07:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:42",
+          "abf": "07:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "07:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35115": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "08:00",
+      "ankunft": "08:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "08:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:02",
+          "abf": "08:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:15",
+          "abf": "08:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:16",
+          "abf": "08:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:17",
+          "abf": "08:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:18",
+          "abf": "08:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:19",
+          "abf": "08:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:20",
+          "abf": "08:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "08:21",
+          "abf": "08:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "08:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35116": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "08:34",
+      "ankunft": "08:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "08:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "08:35",
+          "abf": "08:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:36",
+          "abf": "08:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:37",
+          "abf": "08:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:38",
+          "abf": "08:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:39",
+          "abf": "08:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:40",
+          "abf": "08:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:41",
+          "abf": "08:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:42",
+          "abf": "08:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "08:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35117": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "09:00",
+      "ankunft": "09:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "09:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:02",
+          "abf": "09:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:15",
+          "abf": "09:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:16",
+          "abf": "09:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:17",
+          "abf": "09:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:18",
+          "abf": "09:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:19",
+          "abf": "09:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:20",
+          "abf": "09:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "09:21",
+          "abf": "09:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "09:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35118": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "09:34",
+      "ankunft": "09:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "09:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "09:35",
+          "abf": "09:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:36",
+          "abf": "09:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:37",
+          "abf": "09:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:38",
+          "abf": "09:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:39",
+          "abf": "09:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:40",
+          "abf": "09:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:41",
+          "abf": "09:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:42",
+          "abf": "09:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "09:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35119": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "10:00",
+      "ankunft": "10:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "10:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:02",
+          "abf": "10:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:15",
+          "abf": "10:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:16",
+          "abf": "10:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:17",
+          "abf": "10:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:18",
+          "abf": "10:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:19",
+          "abf": "10:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:20",
+          "abf": "10:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "10:21",
+          "abf": "10:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "10:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35120": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "10:34",
+      "ankunft": "10:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "10:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "10:35",
+          "abf": "10:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:36",
+          "abf": "10:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:37",
+          "abf": "10:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:38",
+          "abf": "10:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:39",
+          "abf": "10:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:40",
+          "abf": "10:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:41",
+          "abf": "10:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:42",
+          "abf": "10:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "10:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35121": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "11:00",
+      "ankunft": "11:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "11:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:02",
+          "abf": "11:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:15",
+          "abf": "11:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:16",
+          "abf": "11:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:17",
+          "abf": "11:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:18",
+          "abf": "11:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:19",
+          "abf": "11:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:20",
+          "abf": "11:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "11:21",
+          "abf": "11:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "11:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35122": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "11:34",
+      "ankunft": "11:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "11:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "11:35",
+          "abf": "11:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:36",
+          "abf": "11:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:37",
+          "abf": "11:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:38",
+          "abf": "11:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:39",
+          "abf": "11:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:40",
+          "abf": "11:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:41",
+          "abf": "11:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:42",
+          "abf": "11:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "11:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35123": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "12:00",
+      "ankunft": "12:22",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "12:00",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "12:02",
+          "abf": "12:14",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "12:15",
+          "abf": "12:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "12:16",
+          "abf": "12:16",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "12:17",
+          "abf": "12:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "12:18",
+          "abf": "12:18",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "12:19",
+          "abf": "12:19",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:20",
+          "abf": "12:20",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "12:21",
+          "abf": "12:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "12:22",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35124": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "12:34",
+      "ankunft": "12:50",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "12:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "12:35",
+          "abf": "12:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:36",
+          "abf": "12:36",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "12:37",
+          "abf": "12:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "12:38",
+          "abf": "12:38",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "12:39",
+          "abf": "12:39",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "12:40",
+          "abf": "12:40",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "12:41",
+          "abf": "12:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "12:42",
+          "abf": "12:48",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "12:50",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35201": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "05:30",
+      "ankunft": "05:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "05:30",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "05:32",
+          "abf": "05:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "05:35",
+          "abf": "05:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "05:36",
+          "abf": "05:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "05:37",
+          "abf": "05:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "05:38",
+          "abf": "05:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "05:39",
+          "abf": "05:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "05:40",
+          "abf": "05:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "05:41",
+          "abf": "05:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "05:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35202": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "05:54",
+      "ankunft": "06:05",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "05:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "05:55",
+          "abf": "05:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "05:56",
+          "abf": "05:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "05:57",
+          "abf": "05:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "05:58",
+          "abf": "05:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "05:59",
+          "abf": "05:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:00",
+          "abf": "06:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "06:01",
+          "abf": "06:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:02",
+          "abf": "06:03",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "06:05",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35203": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "06:20",
+      "ankunft": "06:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "06:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:22",
+          "abf": "06:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "06:35",
+          "abf": "06:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:36",
+          "abf": "06:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "06:37",
+          "abf": "06:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:38",
+          "abf": "06:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "06:39",
+          "abf": "06:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "06:40",
+          "abf": "06:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "06:41",
+          "abf": "06:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "06:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35204": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "06:54",
+      "ankunft": "07:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "06:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "06:55",
+          "abf": "06:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "06:56",
+          "abf": "06:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "06:57",
+          "abf": "06:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:58",
+          "abf": "06:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "06:59",
+          "abf": "06:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:00",
+          "abf": "07:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:01",
+          "abf": "07:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:02",
+          "abf": "07:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "07:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35205": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "07:20",
+      "ankunft": "07:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "07:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:22",
+          "abf": "07:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:35",
+          "abf": "07:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:36",
+          "abf": "07:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:37",
+          "abf": "07:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:38",
+          "abf": "07:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:39",
+          "abf": "07:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:40",
+          "abf": "07:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:41",
+          "abf": "07:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "07:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35206": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "07:54",
+      "ankunft": "08:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "07:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:55",
+          "abf": "07:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:56",
+          "abf": "07:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:57",
+          "abf": "07:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:58",
+          "abf": "07:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:59",
+          "abf": "07:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:00",
+          "abf": "08:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:01",
+          "abf": "08:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:02",
+          "abf": "08:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "08:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35207": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "08:20",
+      "ankunft": "08:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "08:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:22",
+          "abf": "08:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:35",
+          "abf": "08:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:36",
+          "abf": "08:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:37",
+          "abf": "08:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:38",
+          "abf": "08:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:39",
+          "abf": "08:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:40",
+          "abf": "08:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "08:41",
+          "abf": "08:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "08:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35208": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "08:34",
+      "ankunft": "09:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "08:34",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "08:55",
+          "abf": "08:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:56",
+          "abf": "08:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:57",
+          "abf": "08:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:58",
+          "abf": "08:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:59",
+          "abf": "08:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:00",
+          "abf": "09:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:01",
+          "abf": "09:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:02",
+          "abf": "09:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "09:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35209": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "09:20",
+      "ankunft": "09:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "09:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:22",
+          "abf": "09:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:35",
+          "abf": "09:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:36",
+          "abf": "09:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:37",
+          "abf": "09:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:38",
+          "abf": "09:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:39",
+          "abf": "09:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:40",
+          "abf": "09:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "09:41",
+          "abf": "09:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "09:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35210": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "09:54",
+      "ankunft": "10:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "09:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "09:55",
+          "abf": "09:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:56",
+          "abf": "09:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:57",
+          "abf": "09:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:58",
+          "abf": "09:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:59",
+          "abf": "09:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:00",
+          "abf": "10:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:01",
+          "abf": "10:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:02",
+          "abf": "10:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "10:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35211": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "10:20",
+      "ankunft": "10:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "10:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:22",
+          "abf": "10:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:35",
+          "abf": "10:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:36",
+          "abf": "10:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:37",
+          "abf": "10:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:38",
+          "abf": "10:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:39",
+          "abf": "10:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:40",
+          "abf": "10:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "10:41",
+          "abf": "10:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "10:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35212": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "10:54",
+      "ankunft": "11:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "10:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "10:55",
+          "abf": "10:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:56",
+          "abf": "10:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:57",
+          "abf": "10:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:58",
+          "abf": "10:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:59",
+          "abf": "10:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:00",
+          "abf": "11:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:01",
+          "abf": "11:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:02",
+          "abf": "11:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "11:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35213": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "11:20",
+      "ankunft": "11:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "11:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:22",
+          "abf": "11:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:35",
+          "abf": "11:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:36",
+          "abf": "11:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:37",
+          "abf": "11:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:38",
+          "abf": "11:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:39",
+          "abf": "11:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:40",
+          "abf": "11:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "11:41",
+          "abf": "11:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "11:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35214": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "11:54",
+      "ankunft": "12:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "11:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "11:55",
+          "abf": "11:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:56",
+          "abf": "11:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:57",
+          "abf": "11:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:58",
+          "abf": "11:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:59",
+          "abf": "11:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "12:00",
+          "abf": "12:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "12:01",
+          "abf": "12:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "12:02",
+          "abf": "12:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "12:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35215": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "12:20",
+      "ankunft": "12:42",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "12:20",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "12:22",
+          "abf": "12:34",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "12:35",
+          "abf": "12:35",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "12:36",
+          "abf": "12:36",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "12:37",
+          "abf": "12:37",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "12:38",
+          "abf": "12:38",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "12:39",
+          "abf": "12:39",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:40",
+          "abf": "12:40",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "12:41",
+          "abf": "12:41",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "12:42",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35216": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "12:54",
+      "ankunft": "13:10",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "12:54",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "12:55",
+          "abf": "12:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:56",
+          "abf": "12:56",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "12:57",
+          "abf": "12:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "12:58",
+          "abf": "12:58",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "12:59",
+          "abf": "12:59",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "13:00",
+          "abf": "13:00",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "13:01",
+          "abf": "13:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "13:02",
+          "abf": "13:08",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "13:10",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35301": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Heimersdorf Ort",
+      "abfahrt": "06:40",
+      "ankunft": "07:02",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "06:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "06:42",
+          "abf": "06:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "06:55",
+          "abf": "06:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "06:56",
+          "abf": "06:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "06:57",
+          "abf": "06:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "06:58",
+          "abf": "06:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "06:59",
+          "abf": "06:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:00",
+          "abf": "07:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:01",
+          "abf": "07:01",
+          "gleis": "1"
+        },
+        {
+          "station": "Heimersdorf Ort",
+          "ank": "07:02",
+          "abf": null,
+          "gleis": "1a"
+        }
+      ]
+    },
+    "35302": {
+      "linie": "S25",
+      "von": "Heimersdorf Ort",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "07:14",
+      "ankunft": "07:30",
+      "gleis": "1a",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Heimersdorf Ort",
+          "ank": null,
+          "abf": "07:14",
+          "gleis": "1a"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "07:15",
+          "abf": "07:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "07:16",
+          "abf": "07:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:17",
+          "abf": "07:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:18",
+          "abf": "07:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:19",
+          "abf": "07:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:20",
+          "abf": "07:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:21",
+          "abf": "07:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:22",
+          "abf": "07:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "07:30",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35303": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Rheinbogen Ost",
+      "abfahrt": "07:40",
+      "ankunft": "08:01",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "07:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "07:42",
+          "abf": "07:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "07:55",
+          "abf": "07:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "07:56",
+          "abf": "07:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "07:57",
+          "abf": "07:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "07:58",
+          "abf": "07:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "07:59",
+          "abf": "07:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:00",
+          "abf": "08:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "08:01",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35304": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "08:15",
+      "ankunft": "08:30",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "08:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "08:16",
+          "abf": "08:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:17",
+          "abf": "08:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:18",
+          "abf": "08:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:19",
+          "abf": "08:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:20",
+          "abf": "08:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:21",
+          "abf": "08:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:22",
+          "abf": "08:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "08:30",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35305": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Rheinbogen Ost",
+      "abfahrt": "08:40",
+      "ankunft": "09:01",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "08:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "08:42",
+          "abf": "08:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "08:55",
+          "abf": "08:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "08:56",
+          "abf": "08:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "08:57",
+          "abf": "08:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "08:58",
+          "abf": "08:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "08:59",
+          "abf": "08:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:00",
+          "abf": "09:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "09:01",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35306": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "09:15",
+      "ankunft": "09:30",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "09:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "09:16",
+          "abf": "09:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:17",
+          "abf": "09:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:18",
+          "abf": "09:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:19",
+          "abf": "09:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:20",
+          "abf": "09:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:21",
+          "abf": "09:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:22",
+          "abf": "09:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "09:30",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35307": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Rheinbogen Ost",
+      "abfahrt": "09:40",
+      "ankunft": "10:01",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "09:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "09:42",
+          "abf": "09:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "09:55",
+          "abf": "09:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "09:56",
+          "abf": "09:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "09:57",
+          "abf": "09:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "09:58",
+          "abf": "09:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "09:59",
+          "abf": "09:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:00",
+          "abf": "10:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "10:01",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35308": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "10:15",
+      "ankunft": "10:30",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "10:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "10:16",
+          "abf": "10:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:17",
+          "abf": "10:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:18",
+          "abf": "10:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:19",
+          "abf": "10:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:20",
+          "abf": "10:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:21",
+          "abf": "10:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:22",
+          "abf": "10:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "10:30",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35309": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Rheinbogen Ost",
+      "abfahrt": "10:40",
+      "ankunft": "11:01",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "10:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "10:42",
+          "abf": "10:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "10:55",
+          "abf": "10:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "10:56",
+          "abf": "10:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "10:57",
+          "abf": "10:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "10:58",
+          "abf": "10:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "10:59",
+          "abf": "10:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:00",
+          "abf": "11:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "11:01",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35310": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "11:15",
+      "ankunft": "11:30",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "11:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "11:16",
+          "abf": "11:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:17",
+          "abf": "11:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:18",
+          "abf": "11:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:19",
+          "abf": "11:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:20",
+          "abf": "11:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:21",
+          "abf": "11:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:22",
+          "abf": "11:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "11:30",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35311": {
+      "linie": "S25",
+      "von": "Rheinbogen Westhafen",
+      "nach": "Rheinbogen Ost",
+      "abfahrt": "11:40",
+      "ankunft": "12:01",
+      "gleis": "1",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": null,
+          "abf": "11:40",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "11:42",
+          "abf": "11:54",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "11:55",
+          "abf": "11:55",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "11:56",
+          "abf": "11:56",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "11:57",
+          "abf": "11:57",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "11:58",
+          "abf": "11:58",
+          "gleis": "4"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "11:59",
+          "abf": "11:59",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:00",
+          "abf": "12:00",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Ost",
+          "ank": "12:01",
+          "abf": null,
+          "gleis": "1"
+        }
+      ]
+    },
+    "35312": {
+      "linie": "S25",
+      "von": "Rheinbogen Ost",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "12:15",
+      "ankunft": "12:30",
+      "gleis": "2",
+      "hinweis": "Planmäßig",
+      "halte": [
+        {
+          "station": "Rheinbogen Ost",
+          "ank": null,
+          "abf": "12:15",
+          "gleis": "2"
+        },
+        {
+          "station": "Rheinbogen Hauptstraße",
+          "ank": "12:16",
+          "abf": "12:16",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe Ostflügel",
+          "ank": "12:17",
+          "abf": "12:17",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Messe",
+          "ank": "12:18",
+          "abf": "12:18",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Markt",
+          "ank": "12:19",
+          "abf": "12:19",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Nord",
+          "ank": "12:20",
+          "abf": "12:20",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Rathaus",
+          "ank": "12:21",
+          "abf": "12:21",
+          "gleis": "1"
+        },
+        {
+          "station": "Rheinbogen Hbf",
+          "ank": "12:22",
+          "abf": "12:28",
+          "gleis": "3"
+        },
+        {
+          "station": "Rheinbogen Westhafen",
+          "ank": "12:30",
+          "abf": null,
+          "gleis": "1"
+        }
       ]
     }
-  },
+  }
+}
   "kommunikation": [
     {
       "id": "INFO-1001",
