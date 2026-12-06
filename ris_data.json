@@ -1,18 +1,21 @@
 {
   "zugdaten": {
-    "21201": {
-      "linie": "RE12",
-      "von": "A",
-      "nach": "X",
-      "abfahrt": "14:00",
-      "ankunft": "14:45",
-      "gleis": "3",
+    "35000": {
+      "linie": "S25",
+      "von": "Rheinbogen RSB",
+      "nach": "Rheinbogen Westhafen",
+      "abfahrt": "03:01",
+      "ankunft": "03:10",
+      "gleis": "2",
       "hinweis": "Planmäßig",
       "halte": [
-        { "station": "A", "ank": null, "abf": "14:00", "gleis": "3" },
-        { "station": "B", "ank": "14:17", "abf": "14:19", "gleis": "2" },
-        { "station": "C", "ank": "14:31", "abf": "14:32", "gleis": "1" },
-        { "station": "X", "ank": "14:45", "abf": null, "gleis": "4" }
+        { "station": "Rheinbogen RSB", "ank": null, "abf": "03:01", "gleis": "2" },
+        { "station": "Rheinbogen Messe", "ank": "03:03", "abf": "03:03", "gleis": "5" },
+        { "station": "Rheinbogen Markt", "ank": "03:04", "abf": "03:04", "gleis": "1" },
+        { "station": "Rheinbogen Nord", "ank": "03:05", "abf": "03:05", "gleis": "3" },
+        { "station": "Rheinbogen Rathaus", "ank": "03:06", "abf": "03:06", "gleis": "1" },
+        { "station": "Rheinbogen Hbf", "ank": "03:08", "abf": "03:08", "gleis": "3" },
+        { "station": "Rheinbogen Wessthafen", "ank": "03:10", "abf": null, "gleis": "1" },
       ]
     }
   },
