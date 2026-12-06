@@ -75,5 +75,12 @@
         "klasse": "firstclass",
         "strecke": "Bonn Hbf -> Köln Hbf",
         "expires_at": "2026-12-06T14:30:56.256635Z"
+    },
+    "RSB-564332": {
+        "roblox_user": "Eliyas986",
+        "zugtyp": "rbre",
+        "klasse": "secondclass",
+        "strecke": "A -> B",
+        "expires_at": "2026-12-06T14:38:52.941491Z"
     }
 }
