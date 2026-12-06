@@ -16,7 +16,7 @@
         { "station": "Rheinbogen Rathaus", "ank": "03:06", "abf": "03:06", "gleis": "1" },
         { "station": "Rheinbogen Hbf", "ank": "03:08", "abf": "03:08", "gleis": "3" },
         { "station": "Rheinbogen Wessthafen", "ank": "03:10", "abf": null, "gleis": "1" },
-      ]
+      ],
     }
   },
   "kommunikation": [
