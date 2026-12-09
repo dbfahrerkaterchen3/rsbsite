@@ -1,22 +1,39 @@
 {
-  "anschlussanfragen": [
-    {
-      "id": "ANS-001",
-      "bahnhof": "Rheinbogen Hbf",
-      "von_zug": {
-        "zugnummer": "35116",
-        "ankunft": "08:42"
-      },
-      "zu_zug": {
-        "zugnummer": "21201",
-        "abfahrt": "08:48"
-      },
-      "anschlussbahnhof": "RRSB",
-      "von_personal_angefragt": true,
-      "pin_verifiziert": true,
-      "angefragt_von": "Max Mustermann (Tf / PIN)",
-      "prognose_anschlusszeit_min": 4,
-      "status": "angefragt"
-    }
-  ]
+    "anschlussanfragen": [
+        {
+            "id": "ANS-001",
+            "bahnhof": "Rheinbogen Hbf",
+            "von_zug": {
+                "zugnummer": "35116",
+                "ankunft": "08:42"
+            },
+            "zu_zug": {
+                "zugnummer": "21201",
+                "abfahrt": "08:48"
+            },
+            "anschlussbahnhof": "RRSB",
+            "von_personal_angefragt": true,
+            "pin_verifiziert": true,
+            "angefragt_von": "Max Mustermann (Tf / PIN)",
+            "prognose_anschlusszeit_min": 4,
+            "status": "angefragt"
+        },
+        {
+            "id": "ANS-002",
+            "von_zug": {
+                "zugnummer": "1221",
+                "ankunft": "01:00"
+            },
+            "zu_zug": {
+                "zugnummer": "12345",
+                "abfahrt": "01:01"
+            },
+            "anschlussbahnhof": "RRSB",
+            "von_personal_angefragt": true,
+            "pin_verifiziert": true,
+            "angefragt_von": "Eliyas986",
+            "prognose_anschlusszeit_min": 2,
+            "status": "angefragt"
+        }
+    ]
 }
