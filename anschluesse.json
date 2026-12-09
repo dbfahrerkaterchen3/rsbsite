@@ -51,6 +51,23 @@
             "angefragt_von": "Eliyas986",
             "prognose_anschlusszeit_min": 2,
             "status": "angefragt"
+        },
+        {
+            "id": "ANS-004",
+            "von_zug": {
+                "zugnummer": "12345",
+                "ankunft": "20:59"
+            },
+            "zu_zug": {
+                "zugnummer": "1142",
+                "abfahrt": "21:00"
+            },
+            "anschlussbahnhof": "Rheinbogen Hbf",
+            "von_personal_angefragt": true,
+            "pin_verifiziert": true,
+            "angefragt_von": "Eliyas986",
+            "prognose_anschlusszeit_min": 2,
+            "status": "angefragt"
         }
     ]
 }
