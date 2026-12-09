@@ -1,0 +1,21 @@
+{
+  "anschlussanfragen": [
+    {
+      "id": "ANS-001",
+      "bahnhof": "Rheinbogen Hbf",
+      "von_zug": {
+        "zugnummer": "35116",
+        "ankunft": "08:42"
+      },
+      "zu_zug": {
+        "zugnummer": "21201",
+        "abfahrt": "08:48"
+      },
+      "von_personal_angefragt": true,
+      "pin_verifiziert": true,
+      "angefragt_von": "Max Mustermann (Tf / PIN)",
+      "prognose_anschlusszeit_min": 4,
+      "status": "angefragt"
+    }
+  ]
+}
