@@ -11,6 +11,7 @@
         "zugnummer": "21201",
         "abfahrt": "08:48"
       },
+      "anschlussbahnhof": "RRSB",
       "von_personal_angefragt": true,
       "pin_verifiziert": true,
       "angefragt_von": "Max Mustermann (Tf / PIN)",
