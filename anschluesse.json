@@ -34,6 +34,23 @@
             "angefragt_von": "Eliyas986",
             "prognose_anschlusszeit_min": 2,
             "status": "angefragt"
+        },
+        {
+            "id": "ANS-003",
+            "von_zug": {
+                "zugnummer": "1221",
+                "ankunft": "01:00"
+            },
+            "zu_zug": {
+                "zugnummer": "12345",
+                "abfahrt": "01:01"
+            },
+            "anschlussbahnhof": "RRSB",
+            "von_personal_angefragt": true,
+            "pin_verifiziert": true,
+            "angefragt_von": "Eliyas986",
+            "prognose_anschlusszeit_min": 2,
+            "status": "angefragt"
         }
     ]
 }
