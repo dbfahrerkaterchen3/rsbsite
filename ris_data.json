@@ -3833,8 +3833,8 @@
             "status": "notActive"
         },
         "Rheinbogen RSB": {
-            "infotext": "Test",
-            "status": "active"
+            "infotext": "",
+            "status": "notActive"
         }
     }
 }
