@@ -3834,7 +3834,7 @@
     },
     "Rheinbogen RSB": {
       "infotext": "kein regulärer Zugbetrieb",
-      "status: "active"
+      "status": "active"
     }
   }
 }
