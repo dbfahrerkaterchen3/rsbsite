@@ -3826,5 +3826,15 @@
       "fahrzeug": "BR 146.2",
       "hinweis": "Planmäßig"
     }
+  },
+  "zusatzinfos": {
+    "Rheinbogen Westhafen": {
+      "infotext": "",
+      "status": "notActive"
+    },
+    "Rheinbogen RSB": {
+      "infotext": "kein regulärer Zugbetrieb",
+      "status: "active"
+    }
   }
 }
