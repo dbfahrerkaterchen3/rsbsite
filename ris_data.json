@@ -3807,6 +3807,71 @@
                     "gleis": "1"
                 }
             ]
+        },
+        "99983": {
+            "linie": "S25",
+            "von": "Rheinbogen Ost",
+            "nach": "Rheinbogen Westhafen",
+            "abfahrt": "19:15",
+            "ankunft": "19:30",
+            "gleis": "2",
+            "hinweis": "Planmäßig",
+            "halte": [
+                {
+                    "station": "Rheinbogen Ost",
+                    "ank": null,
+                    "abf": "19:15",
+                    "gleis": "2"
+                },
+                {
+                    "station": "Rheinbogen Hauptstraße",
+                    "ank": "19:16",
+                    "abf": "19:16",
+                    "gleis": "1"
+                },
+                {
+                    "station": "Rheinbogen Messe Ostflügel",
+                    "ank": "19:17",
+                    "abf": "19:17",
+                    "gleis": "1"
+                },
+                {
+                    "station": "Rheinbogen Messe",
+                    "ank": "19:18",
+                    "abf": "19:18",
+                    "gleis": "3"
+                },
+                {
+                    "station": "Rheinbogen Markt",
+                    "ank": "19:19",
+                    "abf": "19:19",
+                    "gleis": "1"
+                },
+                {
+                    "station": "Rheinbogen Nord",
+                    "ank": "19:20",
+                    "abf": "19:20",
+                    "gleis": "3"
+                },
+                {
+                    "station": "Rheinbogen Rathaus",
+                    "ank": "19:21",
+                    "abf": "19:21",
+                    "gleis": "1"
+                },
+                {
+                    "station": "Rheinbogen Hbf",
+                    "ank": "19:22",
+                    "abf": "19:28",
+                    "gleis": "3"
+                },
+                {
+                    "station": "Rheinbogen Westhafen",
+                    "ank": "19:30",
+                    "abf": null,
+                    "gleis": "1"
+                }
+            ]
         }
     },
     "kommunikation": [
