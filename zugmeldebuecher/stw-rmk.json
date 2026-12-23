@@ -1,0 +1,40 @@
+{
+  "stellwerk_id": "stw_rmk",
+  "stellwerk_name": "STW Rheinbogen Rathaus",
+  "modus": "eingleisig_erlaubnis",
+  "updated_at": "2026-12-23T16:35:00+01:00",
+  "entries": [
+    {
+      "id": "zmb_001",
+      "datum": "2026-12-23",
+      "zeitpunkt_taetigkeit": "2026-12-23T08:10:00+01:00",
+      "zugnummer": "Test",
+      "herkunft": "Hbf",
+      "richtung": "hbf_nach_rathaus",
+      "taetigkeit": "Posten verständigt",
+      "abfahrt_plan": "08:14",
+      "verspaetung_min": 3,
+      "abfahrt_anzeige": "08:14 +3",
+      "endet_hier": false,
+      "erlaubnis_geprueft": true,
+      "fdl": "Name / Rufname",
+      "notiz": ""
+    },
+    {
+      "id": "zmb_003",
+      "datum": "2026-12-23",
+      "zeitpunkt_taetigkeit": "2026-12-23T08:38:00+01:00",
+      "zugnummer": "Test",
+      "herkunft": "Rheinbogen Messe",
+      "richtung": "ende_rathaus",
+      "taetigkeit": "Zug zurückgesendet",
+      "abfahrt_plan": "08:40",
+      "verspaetung_min": 0,
+      "abfahrt_anzeige": "08:40",
+      "endet_hier": true,
+      "erlaubnis_geprueft": true,
+      "fdl": "Name / Rufname",
+      "notiz": "Wende / Rückfahrt"
+    }
+  ]
+}
