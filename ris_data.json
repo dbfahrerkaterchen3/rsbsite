@@ -3902,8 +3902,8 @@
             "status": "notActive"
         },
         "Rheinbogen Hbf": {
-            "infotext": "Heute kein Zugverkehr der Linie S25 aufgrund einer Bahnsteigsanierung. Busnotverkehr pendelt zwischen Westhafen und Rheinbogen Nord.",
-            "status": "active"
+            "infotext": "",
+            "status": "notActive"
         }
     }
 }
