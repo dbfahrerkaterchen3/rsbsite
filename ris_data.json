@@ -11219,8 +11219,8 @@
             "status": "notActive"
         },
         "Rheinbogen Rathaus": {
-            "infotext": "Kurs 4 (35401 ff.): Mittagsausrücker noch nicht definiert (Route/Zeiten offen).",
-            "status": "active"
+            "infotext": "",
+            "status": "notActive"
         }
     }
 }
